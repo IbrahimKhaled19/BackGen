@@ -11,7 +11,13 @@
     {
       "registryType": "npm",
       "identifier": "@ibrahimkhaled19/backgen",
-  "version": "1.14.1",
+      "version": "1.14.1",
+      "packageArguments": [
+        {
+          "type": "positional",
+          "value": "mcp"
+        }
+      ],
       "transport": {
         "type": "stdio"
       }

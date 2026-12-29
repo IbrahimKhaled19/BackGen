@@ -343,7 +343,7 @@ Start BackGen as an MCP server over stdio. Used by AI assistants (Claude, Cursor
 backgen mcp
 ```
 
-This is the same server exposed via the `npx @ibrahimkhaled19/backgen backgen-mcp` binary. It registers all 10 MCP tools listed in the [AI-Ready](#-ai-ready) section.
+Run `npx @ibrahimkhaled19/backgen mcp` without a global install, or use the standalone `backgen-mcp` binary after installing globally. Both start the same stdio server. See [AI-Ready](#-ai-ready) for the client configuration.
 
 ---
 
