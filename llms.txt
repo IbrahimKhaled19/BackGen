@@ -21,7 +21,7 @@ BackGen ships an MCP server that AI agents can use directly:
   "mcpServers": {
     "backgen": {
       "command": "npx",
-      "args": ["-y", "@ibrahimkhaled19/backgen"]
+      "args": ["-y", "@ibrahimkhaled19/backgen", "mcp"]
     }
   }
 }
